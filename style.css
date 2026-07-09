@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Raleway", sans-serif;
+}
+
+header{
+    background-color: cadetblue;
+    height: 50px;
+    padding: 5px;
+}
+
+#head{
+    display: flex;
+    justify-content: space-around;
+    color: antiquewhite;
+    text-shadow: 2px 4px 6px black;
+}
+
+video{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+img{
+    width: 150px;
+}
+
+.row{
+    background-color: cadetblue;
+    width: 100%;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.col{
+    background-color: antiquewhite;
+    width: 300px;
+    height: 378px;
+    margin: 10px;
+    padding: 5px;
+}
+
+h2{
+    text-align: center;
+    color: brown;
+}
+
+p{
+    margin: 10px;
+}
+
+span{
+    color: red;
+}
+
+button{
+    background-color:darkorchid;
+    color: antiquewhite;
+    padding: 3px;
+    margin-left: 50px;
+    border-radius: 10%;
+    cursor: pointer;
+}
+
+img:hover{
+    transform: scale(1.1);
+}
+
+.col:hover{
+    box-shadow: 2px 4px 6px goldenrod;
+}
+
+footer{
+    background-color: rgb(4, 113, 77);
+    width: 100%;
+    height: 250px; 
+    color: black;
+}
+
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+footer h1{
+    text-align: center;
+    color: antiquewhite;
+    text-decoration: underline;
+}
+
+h4{
+    color: antiquewhite;
+    margin: 10px;
+}
+
+.footer p{
+    color: blue;
+}
+
